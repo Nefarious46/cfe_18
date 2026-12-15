@@ -1,0 +1,31 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$interfacecom_1_1teragrep_1_1cfe18_1_1requestfilter_1_1JsonAble.html" title=" " alt="" coords="5,456,240,501"/>
+<area shape="rect" id="Node000001" href="$classcom_1_1teragrep_1_1cfe18_1_1requestfilter_1_1Action.html" title=" " alt="" coords="303,5,537,50"/>
+<area shape="poly" id="edge2_Node000000_Node000001" title=" " alt="" coords="125,440,138,361,166,258,187,204,213,152,246,103,286,60,306,48,303,53,289,64,250,106,218,155,191,207,171,260,143,362,130,441"/>
+<area shape="rect" id="Node000002" href="$classcom_1_1teragrep_1_1cfe18_1_1requestfilter_1_1Cause.html" title=" " alt="" coords="303,75,537,119"/>
+<area shape="poly" id="edge3_Node000000_Node000002" title=" " alt="" coords="128,440,145,373,175,289,196,246,221,203,251,164,286,130,307,118,304,122,289,134,255,167,226,206,201,248,180,292,150,375,133,442"/>
+<area shape="rect" id="Node000003" href="$classcom_1_1teragrep_1_1cfe18_1_1requestfilter_1_1Classification.html" title=" " alt="" coords="303,144,537,189"/>
+<area shape="poly" id="edge4_Node000000_Node000003" title=" " alt="" coords="133,441,154,386,186,321,230,255,256,225,286,199,309,187,305,191,289,203,260,229,234,258,190,324,159,388,138,442"/>
+<area shape="rect" id="Node000004" href="$classcom_1_1teragrep_1_1cfe18_1_1requestfilter_1_1Effect.html" title=" " alt="" coords="303,213,537,258"/>
+<area shape="poly" id="edge5_Node000000_Node000004" title=" " alt="" coords="140,441,165,400,198,354,238,307,286,268,311,256,308,260,289,273,242,311,202,357,169,403,145,443"/>
+<area shape="rect" id="Node000005" href="$classcom_1_1teragrep_1_1cfe18_1_1requestfilter_1_1Granularity.html" title=" " alt="" coords="303,283,537,327"/>
+<area shape="poly" id="edge6_Node000000_Node000005" title=" " alt="" coords="153,443,211,388,248,361,286,337,316,326,313,330,289,342,251,365,215,393,157,446"/>
+<area shape="rect" id="Node000006" href="$classcom_1_1teragrep_1_1cfe18_1_1requestfilter_1_1Location.html" title=" " alt="" coords="303,352,537,397"/>
+<area shape="poly" id="edge7_Node000000_Node000006" title=" " alt="" coords="185,447,287,406,327,396,323,399,289,412,188,451"/>
+<area shape="rect" id="Node000007" href="$classcom_1_1teragrep_1_1cfe18_1_1requestfilter_1_1ProxiedConnectionInfo.html" title=" " alt="" coords="303,421,537,466"/>
+<area shape="poly" id="edge8_Node000000_Node000007" title=" " alt="" coords="254,461,305,456,300,459,257,465"/>
+<area shape="rect" id="Node000008" href="$classcom_1_1teragrep_1_1cfe18_1_1requestfilter_1_1RemoteInfo.html" title=" " alt="" coords="303,491,537,535"/>
+<area shape="poly" id="edge9_Node000000_Node000008" title=" " alt="" coords="254,491,305,498,300,501,256,496"/>
+<area shape="rect" id="Node000009" href="$classcom_1_1teragrep_1_1cfe18_1_1requestfilter_1_1RequestIdentity.html" title=" " alt="" coords="303,560,537,605"/>
+<area shape="poly" id="edge10_Node000000_Node000009" title=" " alt="" coords="186,505,289,545,328,558,323,560,287,550,187,510"/>
+<area shape="rect" id="Node000010" href="$classcom_1_1teragrep_1_1cfe18_1_1requestfilter_1_1RequestObject.html" title=" " alt="" coords="303,629,537,674"/>
+<area shape="poly" id="edge11_Node000000_Node000010" title=" " alt="" coords="155,509,215,564,251,591,289,615,317,628,312,629,286,619,248,596,211,568,155,515"/>
+<area shape="rect" id="Node000011" href="$classcom_1_1teragrep_1_1cfe18_1_1requestfilter_1_1Result.html" title=" " alt="" coords="303,699,537,743"/>
+<area shape="poly" id="edge12_Node000000_Node000011" title=" " alt="" coords="142,512,169,553,202,600,242,646,289,684,312,698,307,699,286,689,238,649,198,603,165,556,143,517"/>
+<area shape="rect" id="Node000012" href="$classcom_1_1teragrep_1_1cfe18_1_1requestfilter_1_1Subject.html" title=" " alt="" coords="303,768,537,813"/>
+<area shape="poly" id="edge13_Node000000_Node000012" title=" " alt="" coords="136,513,159,568,190,633,234,698,260,728,289,754,310,767,304,768,286,758,256,732,230,702,186,636,154,570,135,518"/>
+<area shape="rect" id="Node000013" href="$classcom_1_1teragrep_1_1cfe18_1_1requestfilter_1_1Timestamp.html" title=" " alt="" coords="303,837,537,882"/>
+<area shape="poly" id="edge14_Node000000_Node000013" title=" " alt="" coords="131,513,150,582,180,665,201,708,226,750,255,789,289,823,308,837,303,837,286,827,251,793,221,753,196,711,175,667,145,583,130,518"/>
+<area shape="rect" id="Node000014" href="$classcom_1_1teragrep_1_1cfe18_1_1requestfilter_1_1Type.html" title=" " alt="" coords="288,906,552,934"/>
+<area shape="poly" id="edge15_Node000000_Node000014" title=" " alt="" coords="127,513,142,596,169,698,189,752,216,804,249,851,289,892,307,906,302,905,286,896,245,855,211,807,184,754,163,700,136,597,126,519"/>
+</map>
