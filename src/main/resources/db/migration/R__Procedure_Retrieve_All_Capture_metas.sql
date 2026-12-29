@@ -70,3 +70,4 @@ BEGIN
     COMMIT;
 END;
 //
+DELIMITER ;
